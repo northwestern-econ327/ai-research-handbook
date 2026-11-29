@@ -1,27 +1,49 @@
 ---
 title: "AI-assisted research programming"
-subtitle: "UMD graduate development economics · Fall 2026"
+subtitle: "Northwestern University · Economics 327 · Winter 2027"
 toc: false
 ---
 
-This site holds the materials for the AI and programming side of the semester-long LSMS project — a guest module by [Emily Beam](https://www.uvm.edu/cas/economics) (University of Vermont). Everything here is built to outlast the course: the setup, the habits, and the code you write are yours to keep.
+**Economic Development in Africa**
+
+Instructor: Professor Christopher Udry
+
+This site holds the materials for the AI and programming side of Economics 327. Throughout the quarter, you will use primary survey data from African countries to address empirical questions in development economics, working with different research partners each week.
+
+These materials will help you develop skills in AI-assisted programming, collaborative research and reproducible empirical analysis using Stata or R. Everything here is built to outlast the course: the setup, the habits, and the code you write are yours to keep.
 
 ## Start here
 
 | If you're... | Go to |
 |---|---|
-| Setting up before the semester | **[Setup guide](setup/README.md)** — do this before the first class (August 31). Start early: the GitHub student-benefits verification can take a few days. |
-| Looking for starting-point files | [Templates](templates/README.md) — config pattern, cleaning/analysis skeletons, `AGENTS.md` house rules |
-| Looking for cheat sheets and links | [Materials](materials/README.md) — Git cheat sheet, research decisions log, links worth your time |
+| Setting up before the quarter | **[Setup guide](setup/README.md)** — complete this before the first class (January 4). Start early: the GitHub student-benefits verification can take a few days. |
+| Looking for starting-point files | [Templates](templates/README.md) — configuration files, Stata and R programming templates, and `AGENTS.md` instructions for AI coding assistants. |
+| Looking for cheat sheets and links | [Materials](materials/README.md) — Git cheat sheets, research decisions log, and additional resources. |
+| Starting a new weekly research project | [Weekly research projects](assignment/README.md) — guidance on setting up your group repository and collaborating with your research partners. |
+| Looking for assignment questions, deadlines or the course AI policy | Canvas. |
 
 ## The workflow
 
-You'll do the semester project in VS Code, with an AI agent working beside your code and your files in your own GitHub repository. That's more setup than opening a chat window — but it's the version where you can actually see what the AI did to your analysis, and where the code survives the semester.
+At the beginning of the quarter, you will choose an African country and become familiar with the primary survey data available for that country. Each week, you will work with new research partners to address an empirical question, comparing results across countries where appropriate.
+
+You will conduct your analysis using Stata or R, with an AI coding assistant working alongside your code and project files in a shared GitHub repository.
+
+That's more setup than opening a chat window — but it's the version where you can see what the AI did to your analysis, collaborate effectively with your research partners, and ensure that your code and results can be reproduced.
+
+You are not expected to have prior programming experience. These materials will guide you through the process of using AI and GitHub to conduct empirical research.
 
 The loop to remember:
 
-> **agent writes → you review → it runs → you check the output → you commit**
+> **Pull → agent writes → you review → run the code → check the output → commit → push**
 
-## Reuse
+AI can help you write, debug and document code, but you remain responsible for understanding your analysis, verifying your results and interpreting them using economic reasoning.
 
-Materials are [CC-BY 4.0](https://creativecommons.org/licenses/by/4.0/) and draw on [Thinking with Agents](https://eabeam.github.io/teaching-ai/), an open collection of AI modules for economists. Instructors: take whatever's useful — everything is plain markdown and LaTeX in [the repo](https://github.com/eabeam/umd-dev-econ-ai).
+## Attribution and reuse
+
+These materials are adapted from [AI-assisted research programming](https://eabeam.github.io/umd-dev-econ-ai/), developed by [Emily Beam](https://www.uvm.edu/cas/economics) (University of Vermont) for graduate development economics at the University of Maryland in Fall 2026.
+
+The original materials are available in [the original GitHub repository](https://github.com/eabeam/umd-dev-econ-ai/) and draw on [Thinking with Agents](https://eabeam.github.io/teaching-ai/), an open collection of AI modules for economists.
+
+The materials have been adapted for Economics 327 at Northwestern University, with additional emphasis on undergraduate instruction, collaborative weekly research projects, cross-country comparisons, and statistical programming in Stata and R.
+
+Materials are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Instructors are welcome to reuse and adapt these resources with appropriate attribution.
