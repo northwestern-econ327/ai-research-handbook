@@ -5,6 +5,7 @@ project:
     - index.qmd
     - setup/README.md
     - templates/README.md
+    - assignment/README.md
     - materials/README.md
     - materials/cleaning_decision_log.md
     - materials/git_cheatsheet.md
@@ -17,24 +18,33 @@ project:
 
 website:
   title: "AI-assisted research programming"
-  description: "Materials for the semester-long LSMS project — UMD graduate development economics, Fall 2026"
-  site-url: https://eabeam.github.io/umd-dev-econ-ai/
-  repo-url: https://github.com/eabeam/umd-dev-econ-ai
+  description: "AI-assisted programming and collaborative empirical research — Economics 327: Economic Development in Africa, Northwestern University, Winter 2027"
+  site-url: https://northwestern-econ327.github.io/ai-research-handbook/
+  repo-url: https://github.com/northwestern-econ327/ai-research-handbook
+
   navbar:
-    background: "#1B4D5C"
+    background: "#4E2A84"
+    foreground: "#FFFFFF"
     left:
+      - text: "Home"
+        href: index.qmd
       - text: "Setup"
         href: setup/README.md
       - text: "Templates"
         href: templates/README.md
+      - text: "Weekly Projects"
+        href: assignment/README.md
       - text: "Materials"
         href: materials/README.md
     right:
       - icon: github
-        href: https://github.com/eabeam/umd-dev-econ-ai
+        href: https://github.com/northwestern-econ327/ai-research-handbook
         aria-label: GitHub
+
   page-footer:
-    center: "CC-BY 4.0 · Emily Beam · draws on [Thinking with Agents](https://eabeam.github.io/teaching-ai/)"
+    left: "Economics 327 · Northwestern University"
+    center: "Adapted from [Emily Beam's materials](https://eabeam.github.io/umd-dev-econ-ai/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)"
+    right: "Draws on [Thinking with Agents](https://eabeam.github.io/teaching-ai/)"
 
 format:
   html:

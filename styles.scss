@@ -1,24 +1,37 @@
 /*-- scss:defaults --*/
-// TwA Bootcamp palette
-$primary: #1B4D5C;      // SlateTeal
-$link-color: #1B4D5C;
-$body-color: #2C3E50;   // DeepCharcoal
+
+// Northwestern University-inspired palette
+$primary: #4E2A84;      // Northwestern Purple
+$link-color: #4E2A84;
+$body-color: #2C3E50;   // Deep Charcoal
 
 /*-- scss:rules --*/
-h1, h2, h3 { color: #1B4D5C; }
-h1 { border-bottom: 2px solid #D4A84B; padding-bottom: 0.2rem; } // UVMGold rule, echoes the deck
-.navbar { border-bottom: 3px solid #D4A84B; }
-code { color: #C0534D; } // SoftCoral
+
+h1, h2, h3 { color: #4E2A84; }
+
+h1 {
+  border-bottom: 2px solid #B6ACD1;
+  padding-bottom: 0.2rem;
+}
+
+.navbar { border-bottom: 3px solid #B6ACD1; }
+
+code { color: #7653A6; }
+
 // Stop filename columns wrapping mid-word. Needs the :not() to outrank Quarto's
 // own `td code:not(.sourceCode){white-space:pre-wrap}`, and the link rule to undo
 // Bootstrap's `.table a{word-break:break-word}`.
+
 td code:not(.sourceCode) { white-space: nowrap; }
 .table td a { word-break: normal; }
+
 // Phones: don't let inline code or long links push the page wider than the
 // screen. overflow-wrap:anywhere only breaks when a token can't fit, so desktop
 // rendering is unchanged.
+
 code:not(.sourceCode), a { overflow-wrap: anywhere; }
-:not(pre) > code { white-space: pre-wrap; } // Quarto sets inline code to `pre`, which defeats overflow-wrap
+:not(pre) > code { white-space: pre-wrap; }
+
 @media (max-width: 575.98px) {
   // Two-column file tables stack: filename on top, description underneath.
   table.table:not(:has(th:nth-child(3))) {
@@ -29,8 +42,12 @@ code:not(.sourceCode), a { overflow-wrap: anywhere; }
     tr { display: block; padding: .5rem 0; border-bottom: 1px solid #dee2e6; }
     td { display: block; border: 0; padding: .1rem 0; }
     td:first-child { font-weight: 600; }
-    td code:not(.sourceCode) { white-space: pre-wrap; } // long example commit messages wrap
+    td code:not(.sourceCode) { white-space: pre-wrap; }
   }
+
   // Wider tables (the decisions-log template) scroll sideways instead.
-  table.table:has(th:nth-child(3)) { display: block; overflow-x: auto; }
+  table.table:has(th:nth-child(3)) {
+    display: block;
+    overflow-x: auto;
+  }
 }
