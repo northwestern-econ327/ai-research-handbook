@@ -1,10 +1,25 @@
-# Assignment
+# Weekly research projects
 
-The semester assignment (LSMS project, Assignments 1–12) is distributed via ELMS — this folder holds supporting notes only.
+For assignment questions, deadlines, submission requirements
+and grading criteria, refer directly to the course syllabus
+and [Canvas](https://canvas.northwestern.edu/).
 
-Quick pointers for getting started:
+## Getting started each week
 
-- **Assignment 1, step 1** requires a World Bank microdata account — if you haven't done [setup step 5](../setup/README.md#5-world-bank-microdata-account), do it now. Access is requested per survey and granted instantly.
-- Choose a country-year with a **full household module** (not a high-frequency phone survey or a panel-only round).
-- Read the questionnaires, enumerator manuals, and Basic Information Document *before* touching the data — the agent can help you digest documentation, but it can't read what you didn't download.
-- Keep the [research decisions log](../materials/cleaning_decision_log.md) alongside each assignment's code.
+Use your group's shared GitHub repository to coordinate your
+research, develop your code and produce reproducible results.
+
+The [weekly project template](https://github.com/northwestern-econ327/weekly-project-template)
+provides a starting point for each assignment.
+
+## Useful resources
+
+- [Setup guide](../setup/README.md) — software and accounts.
+- [Programming templates](../templates/README.md) — Stata,
+  R and AI coding assistant instructions.
+- [Git in VS Code](../materials/git_in_vscode.md) — working
+  with your research partners.
+- [Research decisions log](../materials/cleaning_decision_log.md)
+  — documenting your empirical choices.
+- [Research materials](../materials/README.md) — further
+  guidance and resources.
