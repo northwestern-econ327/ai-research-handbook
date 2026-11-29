@@ -1,10 +1,16 @@
-name: Render Quarto website
+name: Render and publish Quarto website
 
 on:
   workflow_dispatch:
 
 permissions:
   contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
 
 jobs:
   render:
@@ -13,6 +19,9 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
 
       - name: Install Quarto
         uses: quarto-dev/quarto-actions/setup@v2
@@ -23,8 +32,20 @@ jobs:
       - name: Render updated website
         run: quarto render
 
-      - name: Save rendered website
-        uses: actions/upload-artifact@v4
+      - name: Upload website for deployment
+        uses: actions/upload-pages-artifact@v3
         with:
-          name: rendered-website
           path: docs/
+
+  deploy:
+    needs: render
+    runs-on: ubuntu-latest
+
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      - name: Deploy website to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
