@@ -14,6 +14,7 @@ project:
   resources:
     - "templates/*.do"
     - "templates/AGENTS.md"
+    - "templates/CLAUDE.md"
     - "materials/econ_gitignore_template"
 
 website:
