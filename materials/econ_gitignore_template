@@ -1,49 +1,138 @@
 # ==============================================
-# .gitignore for Economics Research Projects
+# .gitignore for Economics 327 Research Projects
+# Northwestern University
 # ==============================================
-# Copy this file to your project root and rename it to .gitignore
-# Then run: git add .gitignore && git commit -m "Add .gitignore for economics project"
+#
+# Copy this file to your project root and rename it to .gitignore.
+#
+# This file is already included in the weekly project template.
+# It helps prevent survey data, personal settings and temporary
+# files from being accidentally committed to GitHub.
+#
+# Always review your changes before committing.
 # ==============================================
+
+
+# ------------------------------------------
+# Survey data directories
+# ------------------------------------------
+# Raw and intermediate survey data should be stored in
+# authorised locations outside the GitHub repository.
+#
+# These rules provide an additional safeguard if data
+# are accidentally placed inside the repository.
+
+data/
+raw/
+clean/
+raw_data/
+clean_data/
+processed_data/
+restricted_data/
+
 
 # ------------------------------------------
 # Data files
 # ------------------------------------------
-# These are typically too large for Git and should be stored
-# separately (e.g., Box, Dropbox, or a data repository).
-# Your README should document where to find the data.
+# Do not commit survey microdata, even to private repositories.
+# Document data sources and access instructions in DATA.md.
+
 *.dta
 *.csv
+*.tsv
 *.xlsx
 *.xls
 *.sav
+*.sas7bdat
+*.xpt
 *.rds
 *.rda
+*.RData
 *.parquet
 *.feather
 *.h5
 *.hdf5
 *.pkl
+*.db
+*.sqlite
+*.sqlite3
+
+# Compressed archives may also contain survey data.
+
+*.zip
+*.tar
+*.tar.gz
+*.gz
+*.7z
+
+
+# ------------------------------------------
+# Personal configuration files
+# ------------------------------------------
+# These contain machine-specific file paths.
+# Each research partner maintains their own local configuration.
+#
+# The shared configuration files and configuration templates
+# should still be committed to GitHub.
+
+config_local.do
+config_local.R
+
+
+# ------------------------------------------
+# Credentials and environment variables
+# ------------------------------------------
+# Never commit passwords, API keys or access tokens.
+
+.env
+.env.*
+.Renviron
+*.pem
+*.key
+
+
+# ------------------------------------------
+# Research outputs
+# ------------------------------------------
+# Generated outputs are excluded by default because they may
+# contain restricted information or disclosive statistics.
+#
+# Only commit specific outputs after confirming that they
+# are permitted under the applicable data-use rules.
+
+/output/*
+!/output/README.md
+!/output/.gitkeep
+
 
 # ------------------------------------------
 # Stata output files
 # ------------------------------------------
-# Log files change every time you run code, so they create
-# noisy commit histories. Re-generate them from do-files instead.
+# Log files can contain sensitive information and change
+# every time the analysis is run.
+# Regenerate them from do-files when needed.
+
 *.log
 *.smcl
+
 
 # ------------------------------------------
 # R output and environment
 # ------------------------------------------
+
 .Rhistory
 .RData
+.Ruserdata
 .Rproj.user/
+.Rapp.history
+
 
 # ------------------------------------------
 # LaTeX auxiliary files
 # ------------------------------------------
-# These are generated during compilation and can always be
+# These are generated during compilation and can be
 # recreated from the .tex source files.
+
 *.aux
 *.bbl
 *.blg
@@ -58,37 +147,82 @@
 *.snm
 *.vrb
 
+
 # ------------------------------------------
 # Compiled PDFs (optional)
 # ------------------------------------------
 # Uncomment the next line if you want to track only source
-# files (.tex, .Rmd) and not compiled output. Leave it
-# commented if you want PDFs in the repo (e.g., for sharing
-# with co-authors who do not compile LaTeX).
+# files and not compiled documents.
+#
+# Only share PDFs containing approved research outputs.
+
 # *.pdf
+
+
+# ------------------------------------------
+# Quarto-generated files (if applicable)
+# ------------------------------------------
+
+.quarto/
+_freeze/
+*_cache/
+*_files/
+
 
 # ------------------------------------------
 # OS-generated files
 # ------------------------------------------
-# These are created automatically by your operating system
-# and have no place in a research project.
+
 .DS_Store
 Thumbs.db
 desktop.ini
 
+
 # ------------------------------------------
 # Editor and IDE files
 # ------------------------------------------
-# Temporary files created by text editors.
+
 *.swp
 *.swo
 *~
+*.tmp
+*.bak
 .vscode/
 .idea/
+
 
 # ------------------------------------------
 # Python (if applicable)
 # ------------------------------------------
+
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
+.venv/
+venv/
+
+
+# ------------------------------------------
+# Approved exceptions
+# ------------------------------------------
+# If a specific aggregate result is permitted to be shared,
+# you can explicitly allow that file here.
+#
+# For example, after reviewing its contents:
+#
+# !/output/table1_Ghana_summary.csv
+#
+# Do not create broad exceptions for entire data directories.
+
+
+# ==============================================
+# Attribution
+#
+# Adapted from Emily Beam's AI-assisted research
+# programming materials.
+#
+# https://github.com/eabeam/umd-dev-econ-ai/
+# CC BY 4.0
+#
+# Adapted for Economics 327 at Northwestern University.
+# ==============================================
