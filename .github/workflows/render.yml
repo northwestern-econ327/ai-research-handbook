@@ -1,0 +1,30 @@
+name: Render Quarto website
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install Quarto
+        uses: quarto-dev/quarto-actions/setup@v2
+
+      - name: Remove old rendered website
+        run: rm -rf docs
+
+      - name: Render updated website
+        run: quarto render
+
+      - name: Save rendered website
+        uses: actions/upload-artifact@v4
+        with:
+          name: rendered-website
+          path: docs/
