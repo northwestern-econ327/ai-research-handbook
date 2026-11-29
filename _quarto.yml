@@ -13,6 +13,7 @@ project:
     - materials/good_commit_messages.md
   resources:
     - "templates/*.do"
+    - "templates/*.R"
     - "templates/AGENTS.md"
     - "templates/CLAUDE.md"
     - "materials/econ_gitignore_template"
